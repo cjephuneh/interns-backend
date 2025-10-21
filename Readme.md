@@ -23,3 +23,14 @@ pip freeze > requirements.txt
 
 Install dependencies if incase you clone the project
 pip install -r requirements.txt
+
+
+create the database 
+
+
+apis 
+/register  POST  Creates account
+/login     POST  login
+/profile   Get   get the profile
+/profile   PUT   update the profile
+/profile   Delete helps us delete a profile 
